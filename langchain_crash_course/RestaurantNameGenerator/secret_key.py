@@ -1,0 +1,2 @@
+openapi_key = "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"
+serpapi_key = ""
